@@ -1,0 +1,8 @@
+order_id,customer_id,amount,status
+101,1,500,completed
+102,1,300,completed
+103,2,700,returned
+104,3,200,completed
+105,3,150,completed
+106,3,100,cancelled
+107,4,900,completed

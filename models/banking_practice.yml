@@ -1,0 +1,9 @@
+version: 2
+sources:
+  - name: raw_in
+    database: dbt_bank
+    schema: raw
+    tables:
+      - name: customers
+      - name: accounts
+      - name: transactions

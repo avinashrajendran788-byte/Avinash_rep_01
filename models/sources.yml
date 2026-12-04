@@ -1,0 +1,18 @@
+version: 2
+sources:
+  - name: core_banking
+    database: NXB_RAW_DEV
+    schema: CORE_BANKING
+    tables:
+      - name: accounts
+      - name: transactions
+        config:
+          loaded_at_field: updated_at
+          freshness:
+            warn_after: {count: 24, period: hour}
+
+  - name: crm
+    database: NXB_RAW_DEV
+    schema: CRM
+    tables:
+      - name: customers

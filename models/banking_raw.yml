@@ -1,0 +1,21 @@
+version: 2 
+
+sources:
+  - name: banking_raw
+    database: PRACTICE_DB
+    schema: RAW 
+    tables:
+         - name: ORDERS
+  
+
+
+  - name: banking_source
+    database: HR
+    schema: HR_SCHEMA
+    tables:   
+         - name: RAW_CUSTOMERS
+         - name: RAW_ORDER
+         - name: RAW_TRANSACTIONS
+
+
+ 
